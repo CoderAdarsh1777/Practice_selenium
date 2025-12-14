@@ -1,0 +1,18 @@
+{
+    "data" : [
+        {
+            "link" : "https://rahulshettyacademy.com/loginpagePractise/",
+            "username" : "rahulshettyacademy",
+            "password" : "learning",
+            "phonename" : "Samsung Note 8",
+            "countryname" : "India"
+        },
+        {
+            "link" : "https://rahulshettyacademy.com/loginpagePractise/",
+            "username" : "rahulshettyacademy",
+            "password" : "learning",
+            "phonename" : "Blackberry",
+            "countryname" : "India"
+        }
+    ]
+}
